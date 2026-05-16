@@ -29,7 +29,7 @@ Preciso de uma função capaz de receber duas entradas: Login e Senha. Ela dever
 
 3. Processamento (O que é informado)
 - Se ao percorrer a lista, encontrar um usuário com login e senha iguais aos informados, retornar "Logado com sucesso"
-- Se nenhum usuário corresponder após percorrer toda a lista, retornar "usuário não encontrado"
+- Se nenhum usuário corresponder após percorrer toda a lista, retornar "Usuário não encontrado"
 
 4. Saídas (O que o computador deve trazer como resposta)
 - "Logado com sucesso" ou "Usuário não encontrado."
@@ -45,7 +45,7 @@ export function verificaLogin(login, senha) {
     {login:"agathacris", senha:""}
 ]
 
-let resultado = 'Não encontrado'; 
+let resultado = 'Usuário não encontrado'; 
   
   usuarios.forEach(function(usuario) {
     if (usuario.login == login && usuario.senha == senha) {

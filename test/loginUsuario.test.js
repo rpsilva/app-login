@@ -10,9 +10,10 @@ describe("Testes para o Login", function(){
 
     it("Validar erro no login", function(){
     const resultadoLogin = verificaLogin("ropesilva", "124")
-    assert.equal(resultadoLogin, "Não encontrado")
+    assert.equal(resultadoLogin, "Usuário não encontrado")
 
     })
+
 
 
 })
